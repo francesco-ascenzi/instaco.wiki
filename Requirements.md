@@ -11,3 +11,9 @@ Dependencies used in this project:
 - `chalk`
 - `stream-json`
 - `zod`
+
+Dev dependencies:
+
+- `typescript`
+- `vitest`
+- `prettier`
