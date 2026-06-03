@@ -1,5 +1,3 @@
-## What Instaco does
-
 Instaco processes Instagram export files and transforms them into structured data.
 
 Key capabilities:
